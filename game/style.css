@@ -1,0 +1,18 @@
+/* Ambermere shell: deep teal night water, amber lantern light. */
+* { box-sizing: border-box; }
+html, body { margin: 0; min-height: 100%; background: #06222b; }
+body {
+  display: grid; place-items: center; min-height: 100vh; padding: 18px;
+  font-family: Georgia, "Times New Roman", serif; color: #f6e7c8;
+  background:
+    radial-gradient(900px 480px at 50% -10%, #155263 0%, transparent 60%),
+    linear-gradient(180deg, #082b36, #04161d);
+}
+#stage { width: min(1280px, 100%); }
+#lake {
+  display: block; width: 100%; height: auto; border-radius: 18px;
+  border: 1px solid rgba(246, 183, 92, .45);
+  box-shadow: 0 24px 70px rgba(0,0,0,.55), 0 0 0 6px rgba(6,34,43,.65);
+  background: #0a3542; cursor: pointer; touch-action: none; user-select: none;
+}
+#fallback { text-align: center; color: #cfe3d8; font-size: 15px; margin: 10px 0 0; }
